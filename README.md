@@ -12,14 +12,13 @@ go install github.com/karashiiro/agents.mcp@latest
 
 ## Usage
 
-Add the server to your MCP client configuration, setting the working directory to your project root:
+Add the server to your MCP client configuration:
 
 ```json
 {
   "mcpServers": {
     "agents-mcp": {
-      "command": "agents-mcp",
-      "cwd": "/path/to/your/project"
+      "command": "agents-mcp"
     }
   }
 }
